@@ -83,10 +83,17 @@ Column and swimlane order are configured separately in the view options:
 - Drag handles are disabled for an automatically sorted axis. Switch that axis
   back to **Manual** to restore its saved order and enable dragging again.
 
-An active Base sort takes precedence over saved manual card ordering. You can
-still move cards between columns and swimlanes, but their position follows the
-sort rather than where you drop them. Clear all sort rules to manually reorder
-cards again; saved manual ordering is retained while sorting is active.
+When **Card order** is unset, an active Base sort takes precedence over saved
+manual card ordering. You can still move cards between columns and swimlanes.
+The Base sort determines where they appear. Clear all sort rules to manually
+reorder cards again. Saved manual ordering is retained while sorting is active.
+
+Select a note property under **Card order** to save dragged positions in the
+notes. Choose a property separate from **Group by** and **Swimlane by**. The view
+sorts numeric positions in ascending order, followed by unnumbered cards. Cards
+with the same position keep their Base query order. Dragging assigns consecutive
+positions starting at 1 to visible cards in each affected column or swimlane
+cell. Other views can sort by the same property with matching filters and grouping.
 
 ### Example
 

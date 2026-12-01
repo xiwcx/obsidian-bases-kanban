@@ -141,4 +141,5 @@ export const DEBOUNCE_DELAY = 50;
 export const EMPTY_STATE_MESSAGES = {
 	NO_ENTRIES: 'No entries found. Add some notes to your base.',
 	NO_PROPERTIES: 'No properties found in entries.',
+	CARD_ORDER_PROPERTY_INVALID: 'Choose a note property for card order that is separate from both grouping properties.',
 } as const;

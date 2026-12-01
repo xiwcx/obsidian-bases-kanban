@@ -38,9 +38,6 @@ jobs:
       - name: Lint
         run: npm run lint
 
-      - name: Check stylesheet selectors
-        run: node scripts/check-styles.mjs
-
       - name: Check formatting
         run: npm run format:check
 

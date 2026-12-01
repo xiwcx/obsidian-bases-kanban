@@ -1,3 +1,4 @@
+import css from '@eslint/css';
 import tsparser from '@typescript-eslint/parser';
 import tseslint from '@typescript-eslint/eslint-plugin';
 import { defineConfig } from 'eslint/config';
@@ -5,6 +6,15 @@ import obsidianmd from 'eslint-plugin-obsidianmd';
 
 export default defineConfig([
 	...obsidianmd.configs.recommended,
+
+	{
+		files: ['**/*.css'],
+		plugins: { css },
+		language: 'css/css',
+		rules: {
+			'css/selector-complexity': ['error', { disallowPseudoClasses: ['has'] }],
+		},
+	},
 
 	{
 		files: ['**/*.ts'],

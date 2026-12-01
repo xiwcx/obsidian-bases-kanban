@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.12.0
+
+### Minor Changes
+
+- 3872421: Add an optional Card order note property that saves dragged positions for use in other views.
+
+### Patch Changes
+
+- e5e6d90: Keep native date inputs compact on cards while avoiding costly CSS selectors.
+
 ## 0.11.0
 
 ### Minor Changes

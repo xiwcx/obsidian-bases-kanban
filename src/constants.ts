@@ -97,6 +97,7 @@ export const CSS_CLASSES = {
 	CARD_GHOST: 'obk-card-ghost',
 	CARD_CHOSEN: 'obk-card-chosen',
 	CARD_PROPERTY: 'obk-card-property',
+	CARD_PROPERTY_DATE_INPUT: 'obk-card-property-date-input',
 	CARD_PROPERTY_WRAP: 'obk-card-property-wrap',
 	CARD_PROPERTY_LABEL: 'obk-card-property-label',
 	CARD_PROPERTY_VALUE: 'obk-card-property-value',

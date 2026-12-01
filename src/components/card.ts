@@ -130,7 +130,12 @@ export function createCard(entry: BasesEntry, ctx: CardRenderCtx, cb: CardCallba
 				valueEl.textContent = text;
 				console.error('KanbanView: could not render property link', error);
 			});
-		} else value.renderTo(valueEl, ctx.app.renderContext);
+		} else {
+			value.renderTo(valueEl, ctx.app.renderContext);
+			if (valueEl.querySelector('input:is([type="date"], [type="datetime-local"])')) {
+				propertyEl.classList.add(CSS_CLASSES.CARD_PROPERTY_DATE_INPUT);
+			}
+		}
 	}
 
 	// JS-managed hover: mouseenter/mouseleave instead of CSS :hover so the

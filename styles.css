@@ -562,13 +562,13 @@
 
 /* Preserve native localized dates, without the bulky disabled-input chrome.
    Let a date move below its label rather than squeeze its internal segments. */
-.obk-card-property:has(input:is([type="date"], [type="datetime-local"])) {
+.obk-card-property-date-input {
 	align-items: baseline;
 	flex-wrap: wrap;
 	row-gap: 2px;
 }
 
-.obk-card-property-value:has(input:is([type="date"], [type="datetime-local"])) {
+.obk-card-property-date-input > .obk-card-property-value {
 	flex-shrink: 0;
 	max-width: 100%;
 }
